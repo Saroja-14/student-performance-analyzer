@@ -1,0 +1,128 @@
+.report-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.report-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.report-sub {
+  font-size: 0.82rem;
+  color: #a0aec0;
+  margin-top: 2px;
+}
+
+.report-close {
+  background: #f0f2f5;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  color: #4a5568;
+  transition: background 0.2s;
+}
+
+.report-close:hover { background: #e2e8f0; }
+
+.report-stats {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.stat-box {
+  flex: 1;
+  min-width: 100px;
+  background: #f7f8fa;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: #718096;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.stat-value.green { color: #276749; }
+.stat-value.red   { color: #c53030; }
+
+.grade-message {
+  background: #f7f8fa;
+  border-left: 4px solid #0057ff;
+  padding: 10px 14px;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin-bottom: 1.25rem;
+}
+
+.subject-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.75rem;
+}
+
+.subject-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.subject-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.subject-name {
+  width: 80px;
+  font-size: 0.85rem;
+  color: #4a5568;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.bar-bg {
+  flex: 1;
+  background: #e2e8f0;
+  border-radius: 999px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.subject-mark {
+  width: 60px;
+  font-size: 0.82rem;
+  color: #718096;
+  text-align: right;
+  flex-shrink: 0;
+}

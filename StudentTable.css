@@ -1,0 +1,70 @@
+.table-wrapper {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.table-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.table-hint {
+  font-size: 0.82rem;
+  color: #a0aec0;
+  margin-bottom: 1rem;
+}
+
+.table-scroll { overflow-x: auto; }
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.student-table th {
+  background: #f7f8fa;
+  padding: 10px 14px;
+  text-align: left;
+  font-size: 0.8rem;
+  color: #718096;
+  font-weight: 600;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.student-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #f0f2f5;
+  white-space: nowrap;
+}
+
+.student-table tbody tr {
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.student-table tbody tr:hover { background: #f7f8fa; }
+.row-selected { background: #ebf4ff !important; }
+
+.name-cell  { font-weight: 600; color: #1a1a2e; }
+.mark-fail  { color: #e53e3e; font-weight: 600; }
+.mark-high  { color: #276749; font-weight: 600; }
+.mark-low   { color: #c53030; font-weight: 600; }
+
+.grade-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.badge-green  { background: #f0fff4; color: #276749; }
+.badge-blue   { background: #ebf4ff; color: #0057ff; }
+.badge-yellow { background: #fffff0; color: #b7791f; }
+.badge-orange { background: #fffaf0; color: #c05621; }
+.badge-red    { background: #fff5f5; color: #c53030; }
